@@ -1,0 +1,37 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Beaver Tree Service, Inc. | Tree Care in Orlando & Central Florida',
+  description = 'Tree removal, tree trimming & pruning, stump grinding, land clearing, and storm cleanup in Greater Orlando & Central Florida. Call (407) 990-2000.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315291f'/%3E%3Cpath d='M16 5L8 18h5l-3 7h12l-3-7h5L16 5z' fill='%23f7f5f0'/%3E%3Crect x='14.5' y='24' width='3' height='4' rx='1' fill='%23b85d2b'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
