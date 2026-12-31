@@ -86,23 +86,23 @@ const BASE_RATES: Record<
 
 const COPY = {
   en: {
-    brand: 'Beaver Tree Service, Inc.',
-    region: 'Orlando, FL · Greater Orlando & Central Florida',
+    brand: 'Beaver Tree Service',
+    region: 'Kennesaw, GA · Greater Metro Atlanta',
     nav: {
       services: 'Services',
       estimator: 'Estimator',
       process: 'Safety Process',
       contact: 'Contact',
-      call: '(407) 990-2000',
+      call: '(678) 616-4209',
     },
     hero: {
-      eyebrow: 'Greater Orlando & Central Florida',
-      headline: 'Careful tree work for Orlando homes & properties.',
+      eyebrow: 'Kennesaw & Greater Metro Atlanta',
+      headline: 'Careful tree work for Kennesaw & Atlanta properties.',
       subheadline:
         'Tree removal, trimming & pruning, stump grinding, land clearing, and storm debris cleanup handled with clear communication and thorough yard cleanup.',
       ctaPrimary: 'Request Free Estimate',
-      ctaSecondary: 'Call (407) 990-2000',
-      photoCaption: 'Canopy & property care across Greater Orlando',
+      ctaSecondary: 'Call (678) 616-4209',
+      photoCaption: 'Canopy & property care across Kennesaw & Metro Atlanta',
       stripItems: [
         'Tree Removal',
         'Trimming & Pruning',
@@ -115,7 +115,7 @@ const COPY = {
       eyebrow: 'What We Do',
       title: 'Five core tree services, executed cleanly.',
       subtitle:
-        'From tight-access residential oaks to post-storm debris hauling across Central Florida, every job starts with a straightforward on-site walkthrough.',
+        'From tight-access residential oaks to post-storm debris hauling across Metro Atlanta, every job starts with a straightforward on-site walkthrough.',
       selectCta: 'Estimate this service',
       items: [
         {
@@ -151,7 +151,7 @@ const COPY = {
         {
           key: 'storm' as ServiceKey,
           title: 'Storm Cleanup & Debris Removal',
-          desc: 'Prompt clearing of downed limbs, split trunks, and wind-blown branch piles after Central Florida storms and heavy squalls.',
+          desc: 'Prompt clearing of downed limbs, split trunks, and wind-blown branch piles after Metro Atlanta storms and heavy squalls.',
           detail: 'Limb clearing & debris haul-away',
         },
       ],
@@ -192,7 +192,7 @@ const COPY = {
         {
           num: '01',
           title: 'On-Site Walkthrough & Written Scope',
-          desc: 'We visit your property in Greater Orlando, assess the tree structure and access path, and give you a clear scope before work begins.',
+          desc: 'We visit your property in Metro Atlanta, assess the tree structure and access path, and give you a clear scope before work begins.',
         },
         {
           num: '02',
@@ -213,31 +213,31 @@ const COPY = {
     },
     contact: {
       eyebrow: 'Get in Touch',
-      title: 'Request an on-site estimate in Greater Orlando.',
+      title: 'Request an on-site estimate in Metro Atlanta.',
       subtitle:
         'Tell us what needs attention on your property, or call us directly to schedule a walkthrough.',
       cardTitle: 'Direct Contact',
       serviceAreaLabel: 'Service Area',
-      serviceAreaText: 'Orlando, FL — Greater Orlando & Central Florida',
+      serviceAreaText: 'Kennesaw, GA — Kennesaw & Greater Metro Atlanta',
       areas: [
-        'Orlando',
-        'Winter Park',
-        'Maitland',
-        'Altamonte Springs',
-        'Lake Nona',
-        'Apopka',
-        'Kissimmee',
-        'Sanford',
+        'Kennesaw',
+        'Marietta',
+        'Alpharetta',
+        'Roswell',
+        'Woodstock',
+        'Acworth',
+        'Smyrna',
+        'Atlanta',
       ],
       form: {
         name: 'Full Name',
         namePlaceholder: 'Your name',
         phone: 'Phone Number',
-        phonePlaceholder: '(407) 555-0199',
+        phonePlaceholder: '(678) 555-0199',
         email: 'Email Address',
         emailPlaceholder: 'you@example.com',
         city: 'City / Neighborhood',
-        cityPlaceholder: 'e.g., Winter Park, College Park, Lake Nona',
+        cityPlaceholder: 'e.g., Marietta, College Park, Woodstock',
         service: 'Service Needed',
         notes: 'Project Details',
         notesPlaceholder:
@@ -245,34 +245,34 @@ const COPY = {
         submit: 'Request Free Estimate',
         successTitle: 'Estimate request prepared',
         successBody:
-          'Thank you! Your project summary is ready. For the fastest response in Greater Orlando, call (407) 990-2000 or send your details directly via email below.',
+          'Thank you! Your project summary is ready. For the fastest response in Metro Atlanta, call (678) 616-4209 or send your details directly via email below.',
         emailAction: 'Open in Email App',
         resetAction: 'Submit Another Request',
       },
     },
     footer: {
-      tagline: 'Tree care & land clearing across Greater Orlando & Central Florida.',
+      tagline: 'Tree care & land clearing across Kennesaw & Greater Metro Atlanta.',
       rights: 'All rights reserved.',
     },
   },
   es: {
-    brand: 'Beaver Tree Service, Inc.',
-    region: 'Orlando, FL · Área Metropolitana de Orlando y Florida Central',
+    brand: 'Beaver Tree Service',
+    region: 'Kennesaw, GA · Área Metropolitana de Atlanta',
     nav: {
       services: 'Servicios',
       estimator: 'Estimador',
       process: 'Proceso Seguro',
       contact: 'Contacto',
-      call: '(407) 990-2000',
+      call: '(678) 616-4209',
     },
     hero: {
-      eyebrow: 'Área de Orlando y Florida Central',
-      headline: 'Trabajo cuidadoso de árboles para hogares en Orlando.',
+      eyebrow: 'Kennesaw y Área Metropolitana de Atlanta',
+      headline: 'Trabajo cuidadoso de árboles en Kennesaw y Atlanta.',
       subheadline:
         'Remoción de árboles, poda y recorte, triturado de tocones, limpieza de terrenos y recogido tras tormentas con comunicación clara y limpieza completa.',
       ctaPrimary: 'Solicitar Estimado Gratis',
-      ctaSecondary: 'Llamar (407) 990-2000',
-      photoCaption: 'Cuidado de copa y propiedades en Orlando y Florida Central',
+      ctaSecondary: 'Llamar (678) 616-4209',
+      photoCaption: 'Cuidado de árboles en Kennesaw y el área de Atlanta',
       stripItems: [
         'Remoción de Árboles',
         'Poda y Recorte',
@@ -362,7 +362,7 @@ const COPY = {
         {
           num: '01',
           title: 'Visita en Sitio y Alcance Claro',
-          desc: 'Visitamos su propiedad en el área de Orlando, evaluamos la estructura del árbol y el acceso, y definimos el alcance antes de iniciar.',
+          desc: 'Visitamos su propiedad en el área de Kennesaw, evaluamos la estructura del árbol y el acceso, y definimos el alcance antes de iniciar.',
         },
         {
           num: '02',
@@ -383,31 +383,31 @@ const COPY = {
     },
     contact: {
       eyebrow: 'Contáctenos',
-      title: 'Solicite un estimado en sitio en el área de Orlando.',
+      title: 'Solicite un estimado en sitio en el área de Kennesaw.',
       subtitle:
         'Cuéntenos qué necesita en su propiedad o llámenos directamente para coordinar una visita.',
       cardTitle: 'Contacto Directo',
       serviceAreaLabel: 'Área de Servicio',
-      serviceAreaText: 'Orlando, FL — Área Metropolitana de Orlando y Florida Central',
+      serviceAreaText: '4635 Todd Court NE, Kennesaw, GA 30144',
       areas: [
-        'Orlando',
-        'Winter Park',
-        'Maitland',
-        'Altamonte Springs',
-        'Lake Nona',
-        'Apopka',
-        'Kissimmee',
-        'Sanford',
+        'Kennesaw',
+        'Marietta',
+        'Alpharetta',
+        'Roswell',
+        'Woodstock',
+        'Acworth',
+        'Smyrna',
+        'Atlanta',
       ],
       form: {
         name: 'Nombre Completo',
         namePlaceholder: 'Su nombre',
         phone: 'Teléfono',
-        phonePlaceholder: '(407) 555-0199',
+        phonePlaceholder: '(678) 555-0199',
         email: 'Correo Electrónico',
         emailPlaceholder: 'usted@correo.com',
         city: 'Ciudad / Vecindario',
-        cityPlaceholder: 'Ej. Winter Park, Lake Nona, Kissimmee',
+        cityPlaceholder: 'Ej. Marietta, Woodstock, Smyrna',
         service: 'Servicio Requerido',
         notes: 'Detalles del Proyecto',
         notesPlaceholder:
@@ -415,13 +415,13 @@ const COPY = {
         submit: 'Solicitar Estimado Gratis',
         successTitle: 'Solicitud de estimado lista',
         successBody:
-          '¡Gracias! Su resumen está listo. Para una respuesta más rápida en Orlando, llame al (407) 990-2000 o envíe su solicitud por correo abajo.',
+          '¡Gracias! Su resumen está listo. Para una respuesta más rápida en Kennesaw, llame al (678) 616-4209 o envíe su solicitud por correo abajo.',
         emailAction: 'Abrir en Correo Electrónico',
         resetAction: 'Enviar Otra Solicitud',
       },
     },
     footer: {
-      tagline: 'Servicio de árboles y limpieza de terrenos en Orlando y Florida Central.',
+      tagline: 'Servicio de árboles y limpieza de terrenos en Kennesaw y Florida Central.',
       rights: 'Todos los derechos reservados.',
     },
   },
@@ -502,12 +502,12 @@ export default function BeaverTreeApp() {
     const serviceTitle =
       t.services.items.find((s) => s.key === formService)?.title ?? formService;
     const subject = encodeURIComponent(
-      `Estimate Request - ${serviceTitle} (${formCity || 'Greater Orlando'})`
+      `Estimate Request - ${serviceTitle} (${formCity || 'Metro Atlanta'})`
     );
     const body = encodeURIComponent(
       `Name: ${formName}\nPhone: ${formPhone}\nEmail: ${formEmail}\nCity/Neighborhood: ${formCity}\nService: ${serviceTitle}\n\nDetails:\n${formNotes}`
     );
-    return `mailto:Info@BeaverTreeOrlando.com?subject=${subject}&body=${body}`;
+    return `mailto:beavertreeserviceasap@gmail.com?subject=${subject}&body=${body}`;
   }, [formName, formPhone, formEmail, formCity, formService, formNotes, t.services.items]);
 
   return (
@@ -536,7 +536,7 @@ export default function BeaverTreeApp() {
                   {t.brand}
                 </span>
                 <span className="hidden text-xs font-medium text-[#4B5D52] sm:block">
-                  Orlando, FL
+                  Kennesaw, GA
                 </span>
               </div>
             </a>
@@ -605,7 +605,7 @@ export default function BeaverTreeApp() {
                 whileHover={{ y: -1 }}
                 whileTap={{ scale: 0.97 }}
                 transition={SPRING}
-                href="tel:+14079902000"
+                href="tel:+16786164209"
                 className="hidden items-center gap-2 rounded-full bg-[#B85D2B] px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors duration-150 hover:bg-[#97481E] sm:inline-flex"
               >
                 <Phone className="h-3.5 w-3.5" />
@@ -651,7 +651,7 @@ export default function BeaverTreeApp() {
                     </a>
                   ))}
                   <a
-                    href="tel:+14079902000"
+                    href="tel:+16786164209"
                     className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-[#B85D2B] px-4 py-3 text-sm font-semibold text-white"
                   >
                     <Phone className="h-4 w-4" />
@@ -702,7 +702,7 @@ export default function BeaverTreeApp() {
                     whileHover={{ y: -2 }}
                     whileTap={{ scale: 0.98 }}
                     transition={SPRING}
-                    href="tel:+14079902000"
+                    href="tel:+16786164209"
                     className="inline-flex items-center gap-2 rounded-full border border-[#15291F]/25 bg-white px-6 py-3.5 text-sm font-semibold text-[#15291F] transition-colors duration-150 hover:border-[#15291F] hover:bg-[#EBE6DC]/60"
                   >
                     <Phone className="h-4 w-4 text-[#B85D2B]" />
@@ -712,11 +712,11 @@ export default function BeaverTreeApp() {
 
                 <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#E4DFD5] pt-6 text-xs font-medium text-[#4B5D52]">
                   <a
-                    href="mailto:Info@BeaverTreeOrlando.com"
+                    href="mailto:beavertreeserviceasap@gmail.com"
                     className="inline-flex items-center gap-1.5 transition-colors hover:text-[#15291F]"
                   >
                     <Mail className="h-3.5 w-3.5 text-[#B85D2B]" />
-                    <span>Info@BeaverTreeOrlando.com</span>
+                    <span>beavertreeserviceasap@gmail.com</span>
                   </a>
                   <span className="hidden text-[#C7BFAF] sm:inline">•</span>
                   <span className="inline-flex items-center gap-1.5">
@@ -744,7 +744,7 @@ export default function BeaverTreeApp() {
                   <div className="flex flex-wrap items-center justify-between gap-2 bg-[#15291F] px-5 py-4 text-xs text-[#E8E3D9]">
                     <span className="font-medium">{t.hero.photoCaption}</span>
                     <span className="rounded-full bg-white/10 px-2.5 py-1 font-semibold text-[#F7F5F0]">
-                      Beaver Tree Service, Inc.
+                      Beaver Tree Service
                     </span>
                   </div>
                 </div>
@@ -1135,11 +1135,11 @@ export default function BeaverTreeApp() {
                         {t.estimator.callPrompt}
                       </span>
                       <a
-                        href="tel:+14079902000"
+                        href="tel:+16786164209"
                         className="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-white hover:text-[#E39A6F]"
                       >
                         <Phone className="h-3.5 w-3.5" />
-                        <span>(407) 990-2000</span>
+                        <span>(678) 616-4209</span>
                       </a>
                     </div>
                   </div>
@@ -1214,14 +1214,14 @@ export default function BeaverTreeApp() {
             </div>
           </section>
 
-          {/* Estimate Form & Orlando Contact Card */}
+          {/* Estimate Form & Kennesaw Contact Card */}
           <section
             id="contact"
             className="border-t border-[#E4DFD5] bg-[#15291F] py-16 text-[#F7F5F0] lg:py-24"
           >
             <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
               <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
-                {/* Orlando Contact Card */}
+                {/* Kennesaw Contact Card */}
                 <motion.div
                   initial={{ opacity: 0, y: 18 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -1245,7 +1245,7 @@ export default function BeaverTreeApp() {
                     </h3>
 
                     <a
-                      href="tel:+14079902000"
+                      href="tel:+16786164209"
                       className="flex items-center gap-3.5 rounded-xl bg-white/8 px-4 py-3.5 transition-colors hover:bg-white/14"
                     >
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#B85D2B] text-white">
@@ -1254,13 +1254,13 @@ export default function BeaverTreeApp() {
                       <div>
                         <span className="block text-xs text-[#AFC2B7]">Phone</span>
                         <span className="block text-base font-semibold text-white">
-                          (407) 990-2000
+                          (678) 616-4209
                         </span>
                       </div>
                     </a>
 
                     <a
-                      href="mailto:Info@BeaverTreeOrlando.com"
+                      href="mailto:beavertreeserviceasap@gmail.com"
                       className="flex items-center gap-3.5 rounded-xl bg-white/8 px-4 py-3.5 transition-colors hover:bg-white/14"
                     >
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/12 text-[#F7F5F0]">
@@ -1269,10 +1269,19 @@ export default function BeaverTreeApp() {
                       <div className="min-w-0">
                         <span className="block text-xs text-[#AFC2B7]">Email</span>
                         <span className="block truncate text-sm font-semibold text-white sm:text-base">
-                          Info@BeaverTreeOrlando.com
+                          beavertreeserviceasap@gmail.com
                         </span>
                       </div>
                     </a>
+
+                    <div className="flex items-center justify-between rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-xs text-[#C9D6CE]">
+                      <span>{lang === 'es' ? 'Tel. Alternativo:' : 'Alternate Tel:'}</span>
+                      <a href="tel:+16782516350" className="font-semibold text-white hover:text-[#E39A6F]">(678) 251-6350</a>
+                    </div>
+
+                    <div className="rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-xs text-[#C9D6CE]">
+                      <span className="font-semibold text-white">Visa · Mastercard · Discover · Cash / Check</span>
+                    </div>
 
                     <div className="pt-2">
                       <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#AFC2B7]">
@@ -1476,6 +1485,41 @@ export default function BeaverTreeApp() {
                   </AnimatePresence>
                 </motion.div>
               </div>
+
+              {/* Interactive Google Maps Location */}
+              <motion.div
+                initial={{ opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={REVEAL_TRANSITION}
+                className="mt-10 overflow-hidden rounded-3xl border border-white/15 bg-white/5 shadow-xl"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 px-6 py-4">
+                  <div className="flex items-center gap-2.5">
+                    <MapPin className="h-4 w-4 text-[#E39A6F]" />
+                    <span className="text-sm font-semibold text-white">
+                      4635 Todd Court NE, Kennesaw, GA 30144
+                    </span>
+                  </div>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=4635+Todd+Court+NE,+Kennesaw,+GA+30144"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:border-[#B85D2B] hover:bg-[#B85D2B]"
+                  >
+                    <span>{lang === 'es' ? 'Abrir en Google Maps' : 'Open in Google Maps'}</span>
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+                <iframe
+                  title="Beaver Tree Service - 4635 Todd Court NE, Kennesaw, GA 30144"
+                  src="https://maps.google.com/maps?q=4635+Todd+Court+NE,+Kennesaw,+GA+30144&t=&z=11&ie=UTF8&iwloc=&output=embed"
+                  className="h-[340px] w-full border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+              </motion.div>
             </div>
           </section>
         </main>
@@ -1492,16 +1536,16 @@ export default function BeaverTreeApp() {
 
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs">
               <a
-                href="tel:+14079902000"
+                href="tel:+16786164209"
                 className="font-semibold text-white hover:text-[#E39A6F]"
               >
-                (407) 990-2000
+                (678) 616-4209
               </a>
               <a
-                href="mailto:Info@BeaverTreeOrlando.com"
+                href="mailto:beavertreeserviceasap@gmail.com"
                 className="hover:text-white"
               >
-                Info@BeaverTreeOrlando.com
+                beavertreeserviceasap@gmail.com
               </a>
               <span className="text-[#7E9688]">
                 © {new Date().getFullYear()} {t.brand}. {t.footer.rights}
